@@ -10,6 +10,7 @@ A modern, stylish **digital clock** web app featuring a gradient background with
 - **TailwindCSS** – Modern styling and utility-first design.
 - **JavaScript (Vanilla JS)** – Live clock and date updates.
 - **Google Fonts** – for stylish digital numbers.
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -26,15 +27,14 @@ A modern, stylish **digital clock** web app featuring a gradient background with
 
 ## How to Clone or download:
 
-```bash
-git clone https://github.com/Anayatul-Ahad-Shoikot/digital_live_clock_wallpaper.git
-Open index.html in any modern browser.
-The clock will automatically display the current time, AM/PM, and date.
-```
+- git clone https://github.com/Anayatul-Ahad-Shoikot/digital_live_clock_wallpaper.git
+- Open index.html in any modern browser.
+- The clock will automatically display the current time, AM/PM, and date.
+
 
 ## How to set as windows wallpaper:
 
-- Install Live Wallpaper from Microsoft Store. [Live Wallpaper](https://github.com/Anayatul-Ahad-Shoikot/digital_live_clock_wallpaper.git)
+- Install Live Wallpaper from Microsoft Store. [Live Wallpaper](https://apps.microsoft.com/detail/9NTM2QC6QWS7?hl=en-us&gl=US&ocid=pdpshare)
 - Open the app and click ( + ) icon named 'Add wallpaper' from navbar
 - Simply drag and drop the index.html file
 - Press okay
@@ -44,4 +44,5 @@ The clock will automatically display the current time, AM/PM, and date.
 
 ## License:
 
-This project is open source. Feel free to use, modify, and share. Made without brain by "The great and only one piece in the Universe" Anayatul Ahad Shoikot
+This project is open source. Feel free to use, modify, and share. 
+Made without brain by **"The greatest and only one piece in the Universe"** Anayatul Ahad Shoikot 🙂
