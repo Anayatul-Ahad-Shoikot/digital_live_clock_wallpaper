@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Wallpoet&display=swap" rel="stylesheet">
+  <title>Digital - Clock</title>
+</head>
+
+<body class="select-none flex flex-col justify-center items-center w-screen h-screen bg-gradient-to-tr from-black via-slate-950 to-slate-900">
+  <div class="flex gap-2 justify-center items-center flex-col mx-auto">
+    <div class="flex gap-2 justify-center items-start">
+      <div class="flex justify-center items-center bg-[rgba(255,255,255,0.1)] px-[45px] rounded-[8px] text-[15rem] font-extrabold font-[Wallpoet] text-white min-w-[500px] mx-0"><h1 id="H" class="mx-0 px-0"></h1></div>
+      <div class="flex justify-center items-center bg-[rgba(255,255,255,0.1)] px-[45px] rounded-[8px] text-[15rem] font-extrabold font-[Wallpoet] text-white min-w-[500px] mx-0"><h1 id="M" class="mx-0 px-0"></h1></div>
+      <div class="flex justify-center items-center bg-[rgba(255,255,255,0.1)] px-[45px] rounded-[8px] text-[15rem] font-extrabold font-[Wallpoet] text-white min-w-[500px] mx-0"><h1 id="S" class="mx-0 px-0"></h1></div>
+    </div>
+    <div class="flex justify-end w-full">
+      <span id="ampm" class="text-white text-5xl font-bold font-[Wallpoet] bg-[rgba(255,255,255,0.1)] px-[15px] py-[8px] rounded-[8px]"></span>
+    </div>
+  </div>
+  <span id="date" class="bg-[rgba(255,255,255,0.1)] px-[15px] py-[8px] rounded-[8px] text-white font-[Wallpoet] text-4xl absolute top-[1rem] right-[1rem]"></span>
+  <script>
+    function formatTime(num) {
+      return String(num).padStart(2, "0");
+    }
+    function updateClock() {
+      const now = new Date();
+      let hours = now.getHours();
+      const minutes = now.getMinutes();
+      const seconds = now.getSeconds();
+      const ampm = hours >= 12 ? "PM" : "AM";
+      hours = hours % 12 || 12;
+      document.getElementById("H").textContent = formatTime(hours);
+      document.getElementById("M").textContent = formatTime(minutes);
+      document.getElementById("S").textContent = formatTime(seconds);
+      document.getElementById("ampm").textContent = ampm;
+      const optionsWeekday = { weekday: 'long' };
+      const optionsDate = { day: 'numeric', month: 'long', year: 'numeric' };
+      const weekday = now.toLocaleDateString(undefined, optionsWeekday);
+      const fullDate = now.toLocaleDateString(undefined, optionsDate);
+      document.getElementById("date").innerHTML = `${weekday}<br>${fullDate}`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+</body>
+</html>
